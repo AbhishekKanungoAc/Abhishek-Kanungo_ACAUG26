@@ -1,0 +1,3 @@
+Engineer,1,raj,20000.0,java
+Manager,102,abhishke,50000.0,it
+SalesPerson,2,abhay,60000.0,25.0
